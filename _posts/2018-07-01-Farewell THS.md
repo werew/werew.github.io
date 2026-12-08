@@ -6,7 +6,7 @@ categories: [Miscellaneous]
 tags: ['CTF']
 img_path: "/unsorted"
 image:
-    path: "/logo_ths.png"
+    path: "logo_ths.png"
 ---
 
 The [THS](https://ths.eemcs.utwente.nl/)

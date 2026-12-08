@@ -5,7 +5,7 @@ date: 2019-10-03
 categories: [Reverse Engineering]
 tags: ['Symbolic execution', 'Tracing', 'Program synthesis']
 image:
-    path: "/unsorted/check_cfg.png"
+    path: "unsorted/check_cfg.png"
 ---
 
 I have recently published a blogpost showing some of the work I have done during my internship at [Quarkslab](https://quarkslab.com/).

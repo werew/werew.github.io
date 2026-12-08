@@ -4,7 +4,7 @@ description: "Walkthrough of levels 0 to 16 of the Natas web security wargame on
 date: 2015-11-20
 categories: [Writeups, OverTheWire.org]
 image:
-    path: "/unsorted/otw.jpg"
+    path: "unsorted/otw.jpg"
 ---
 
 Another fast walthrough of one of the most famous wargames out there.

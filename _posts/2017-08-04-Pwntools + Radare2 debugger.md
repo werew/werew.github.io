@@ -5,7 +5,7 @@ date: 2017-08-04
 categories: [Exploitation]
 tags: ['Radare2', 'Pwntools', 'Debug']
 image:
-    path: "/unsorted/r-2-logo.png"
+    path: "unsorted/r-2-logo.png"
 ---
 
 [Pwntools](https://github.com/Gallopsled/pwntools/tree/stable)

@@ -7,7 +7,7 @@ tags: ['AI', 'Watermarking', 'Cryptography']
 img_path: ""
 math: true
 image:
-    path: "/synthid-key-recovery-banner.png"
+    path: "synthid-key-recovery-banner.png"
 ---
 Watermarking has become more and more ubiquitous in LLM-land, for reasons of regulatory compliance, to prove content origin, enforce accountability and transparency.
 It works by embedding an invisible statistical signal into AI-generated text which can later be used to verify if a text was producesd by a given model/provider.

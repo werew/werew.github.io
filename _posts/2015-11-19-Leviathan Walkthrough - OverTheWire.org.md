@@ -4,7 +4,7 @@ description: "Walkthrough of all seven levels of the Leviathan wargame on OverTh
 date: 2015-11-19
 categories: [Writeups, OverTheWire.org]
 image:
-    path: "/unsorted/levi.jpg"
+    path: "unsorted/levi.jpg"
 ---
 
 

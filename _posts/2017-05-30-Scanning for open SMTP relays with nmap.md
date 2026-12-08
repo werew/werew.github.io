@@ -5,7 +5,7 @@ date: 2017-05-30
 categories: [Network Security]
 tags: ['SMTP', 'Nmap']
 image:
-    path: "/unsorted/nmap.jpg"
+    path: "unsorted/nmap.jpg"
 ---
 
 

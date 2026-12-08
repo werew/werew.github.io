@@ -6,7 +6,7 @@ categories: ['AI Security']
 tags: ['AI', 'Prompt Injection']
 img_path: ""
 image:
-    path: "/prompt-inj-banner.png"
+    path: "prompt-inj-banner.png"
 ---
 
 > **Update: 12 May 2026**    

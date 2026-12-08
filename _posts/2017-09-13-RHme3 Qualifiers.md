@@ -5,7 +5,7 @@ date: 2017-09-13
 categories: [Writeups, RHme]
 tags: ['CTF', 'Whitebox Crypto', 'Side Channel Analysis']
 image:
-    path: "/unsorted/rhme3.png"
+    path: "unsorted/rhme3.png"
 ---
 
 Some time ago RHme3 qualifiers were ending. The challenges 
