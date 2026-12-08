@@ -5,7 +5,7 @@ date: 2016-01-09
 categories: [Network Security]
 tags: ['MITM', 'ARP']
 image:
-    path: "unsorted/poison.webp"
+    path: "/unsorted/poison.webp"
 ---
 
 The Internet is extremely full of articles about the principles of an ARP 

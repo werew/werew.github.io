@@ -49,9 +49,18 @@ categories: [Category]
 tags: ['tag1', 'tag2']
 img_path: "YYYY-MM-DD-post-slug"   # folder under assets/img/ for post images
 image:
-    path: "/banner.webp"           # relative to img_path
+    path: "/banner.webp"           # relative to img_path; MUST start with "/"
 ---
 ```
+
+`image.path` must start with `/`. `Gemfile.lock` is gitignored, so CI resolves
+`jekyll-seo-tag` fresh (2.9.x), and since 2.9.0 it resolves a path without a
+leading slash against the *post's* URL (`/posts/<slug>/banner.png`). Chirpy's
+`head.html` then fails to rewrite it to the `img_cdn`/`img_path` location, and
+`og:image`/`twitter:image` point at a 404 — social previews (Reddit, X, etc.)
+silently show no image. The in-page banner still renders, so this is easy to
+miss. Check the live tag with
+`curl -s <post-url> | grep -o 'og:image" content="[^"]*'`.
 
 `description` is not optional in practice. It feeds four things at once: the
 meta description, the Open Graph tags, the schema.org `BlogPosting`, and the

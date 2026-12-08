@@ -6,7 +6,7 @@ categories: [Exploitation]
 tags: ['Buffer overflow', 'MIPS']
 img_path: "/unsorted"
 image:
-    path: "buff_over.png"
+    path: "/buff_over.png"
 ---
 
 One of the most used architecture when teaching about processors at the

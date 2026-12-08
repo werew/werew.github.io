@@ -7,7 +7,7 @@ tags: ['AI', 'Data Extraction', 'Privacy']
 img_path: ""
 math: true
 image:
-    path: "data-extraction-lab2-banner.png"
+    path: "/data-extraction-lab2-banner.png"
     alt: '"Show me what you got!" - cit from Rick and Morty'
 ---
 

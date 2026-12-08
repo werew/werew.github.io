@@ -7,7 +7,7 @@ tags: ['AI', 'Data Extraction', 'Privacy']
 img_path: ""
 math: true
 image:
-    path: "data-extraction-lab1-banner.png"
+    path: "/data-extraction-lab1-banner.png"
 ---
 
 Neural networks are trained to learn patterns, but sometimes they learn a bit too well.
