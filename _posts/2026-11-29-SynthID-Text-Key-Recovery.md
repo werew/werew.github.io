@@ -184,9 +184,7 @@ honest unwatermarked text (control)                    0.5084     1.11  clean
 *The shuffled-preference control runs the identical forging machinery, but with the learned preference randomly reordered first. It is to show that if forgery only succeeds with the real preference and fails with the shuffled one, the thing fooling the detector is the learned signal, not some artifact of the setup.*
 
 With no key, no table, no seed we are still able to forge arbitrary text and fool the detector. 
-The cost that scales with table size is how much text you need to collect: the number of buckets grows with the table, and 
-
-This attack however needs about one observed token per bucket to get a usable estimate. With a sampling table of size $2^{16}$ that's ~50k tokens of text.
+The cost that scales with table size is how much text you need to collect: the number of buckets grows with the table, and this attack needs about one observed token per bucket to get a usable estimate. With a sampling table of size $2^{16}$ that's ~50k tokens of text.
 
 ## Where this stands
 
